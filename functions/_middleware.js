@@ -3,7 +3,10 @@ const anciennesPages = {
   '/blog-entretien-toiture': '/nettoyage',
   '/entretien-toiture-montauban': '/nettoyage',
   '/blog-zinguerie': '/zinguerie',
-  '/zinguerie-un-element-cle-pour-une-toiture-etanche-a-montauban': '/zinguerie'
+  '/zinguerie-un-element-cle-pour-une-toiture-etanche-a-montauban': '/zinguerie',
+  // Jeff ne propose pas d'inspection par drone : ne plus exposer cette ancienne offre.
+  '/inspection-drone-toiture-montauban': '/couverture',
+  '/inspection-drone-toiture-montauban.html': '/couverture'
 };
 export async function onRequest(context) {
   const url = new URL(context.request.url);
